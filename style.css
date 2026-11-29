@@ -1,0 +1,39 @@
+:root {
+  --bg: #0f1115;
+  --text: #f2f2f5;
+  --muted: #a0a3ad;
+  --accent: #7c5cff;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  margin-top: 2.5rem;
+  color: var(--accent);
+}
+
+p, li {
+  color: var(--muted);
+}
+
+a {
+  color: var(--accent);
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.875rem;
+}

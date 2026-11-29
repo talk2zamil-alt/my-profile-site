@@ -37,3 +37,22 @@ footer {
   margin-top: 3rem;
   font-size: 0.875rem;
 }
+.skills {
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.skills li {
+  background: #181b22;
+  border: 1px solid #2a2e38;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .skills {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

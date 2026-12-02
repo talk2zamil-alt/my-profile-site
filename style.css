@@ -8,7 +8,7 @@
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: system-ui, sans-serif;
+  font-family: 'Inter', system-ui, sans-serif;
   line-height: 1.6;
   max-width: 640px;
   margin: 0 auto;
@@ -98,4 +98,19 @@ nav {
 a:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
+}
+.button {
+  display: inline-block;
+  background: #5b3fe0;
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.button:hover {
+  background: #4a31c4;
+  transform: translateY(-2px);
 }

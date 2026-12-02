@@ -3,6 +3,11 @@
   --text: #f2f2f5;
   --muted: #a0a3ad;
   --accent: #7c5cff;
+  --surface: #181b22;
+  --border: #2a2e38;
+  --accent-strong: #5b3fe0;
+  --accent-strong-hover: #4a31c4;
+  --radius: 12px;
 }
 
 body {
@@ -45,9 +50,9 @@ footer {
 }
 
 .skills li {
-  background: #181b22;
-  border: 1px solid #2a2e38;
-  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
   padding: 1rem 1.25rem;
 }
 
@@ -68,7 +73,7 @@ nav {
   gap: 1rem;
   padding-bottom: 1.5rem;
   margin-bottom: 2rem;
-  border-bottom: 1px solid #2a2e38;
+  border-bottom: 1px solid var(--border);
 }
 
 .logo {
@@ -101,7 +106,7 @@ a:focus-visible {
 }
 .button {
   display: inline-block;
-  background: #5b3fe0;
+  background: var(--accent-strong);
   color: #ffffff;
   padding: 0.75rem 1.5rem;
   border-radius: 999px;
@@ -111,6 +116,22 @@ a:focus-visible {
 }
 
 .button:hover {
-  background: #4a31c4;
+  background: var(--accent-strong-hover);
+  transform: translateY(-2px);
+}
+.skills li {
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.skills li:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+.skills li {
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.skills li:hover {
+  border-color: var(--accent);
   transform: translateY(-2px);
 }

@@ -1,52 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">   
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zamil | Profile</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zamil | Websites and automation for restaurants</title>
+  <meta name="description" content="I build websites with online booking, AI assistants and automatic admin work for restaurants and food businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header id="top">
-    <nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="hero" id="top">
+    <nav class="wrap" aria-label="Main">
       <a href="#top" class="logo">Zamil</a>
       <ul class="nav-links">
-        <li><a href="#learning">Learning</a></li>
-        <li><a href="#goal">Goal</a></li>
+        <li><a href="#help">What I do</a></li>
+        <li><a href="#work">Work</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <h1>Hi, I'm Zamil</h1>
-    <p>I'm learning to build websites and AI automations.</p>
+
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1>Take bookings while your kitchen is busy</h1>
+        <p>I build websites for restaurants and food businesses. Guests book a table online, an AI assistant answers their questions, and every booking lands in your inbox and your spreadsheet.</p>
+        <div class="buttons">
+          <a class="button" href="mailto:talk2zamil@gmail.com?subject=A%20website%20for%20my%20restaurant">Email me</a>
+          <a class="button button-light" href="https://spice-route-next.vercel.app/#ask" target="_blank" rel="noopener">Try the live demo</a>
+        </div>
+      </div>
+      <img class="phone" src="spice-route-chat.jpg" width="780" height="1520" alt="The demo assistant on a phone. It suggests two dishes under ₦8,000 and prepares a table booking for four guests.">
+    </div>
   </header>
 
-  <main>
-    <section id="learning">
-      <h2>What I'm learning</h2>
-      <ul class="skills">
-        <li>HTML and CSS</li>
-        <li>JavaScript</li>
-        <li>AI agents and automation</li>
+  <main id="main">
+    <section class="wrap" id="help" aria-labelledby="help-title">
+      <h2 id="help-title">Less admin, fewer lost bookings</h2>
+      <ul class="services">
+        <li>
+          <h3>A website that takes bookings</h3>
+          <p>Your menu, your opening hours and a booking form that works on every phone. It refuses times when you are closed.</p>
+        </li>
+        <li>
+          <h3>An assistant that answers questions</h3>
+          <p>Guests ask about dishes, prices and hours at any time. It uses only your real menu, and it helps them prepare a booking.</p>
+        </li>
+        <li>
+          <h3>Admin that does itself</h3>
+          <p>Each booking is saved, emailed to you and added to a Google Sheet. Every evening you get a list of tomorrow's guests.</p>
+        </li>
       </ul>
     </section>
 
-    <section id="goal">
-      <h2>My goal</h2>
-      <p>Build premium websites and automations for real clients.</p>
-      <a href="https://github.com/talk2zamil-alt" class="button">See my GitHub</a>
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="wrap work-grid">
+        <img src="spice-route-home.jpg" width="1280" height="800" loading="lazy" alt="The home page of the Spice Route Kitchen demo website.">
+        <div>
+          <h2 id="work-title">Spice Route Kitchen</h2>
+          <p>A complete demo for a restaurant that does not exist. You can filter the menu, ask the assistant a question and send a test booking.</p>
+          <dl class="scores">
+            <div><dt>Speed</dt><dd>95</dd></div>
+            <div><dt>Accessibility</dt><dd>100</dd></div>
+            <div><dt>Best practices</dt><dd>100</dd></div>
+          </dl>
+          <p class="note">Google Lighthouse scores out of 100, on mobile, December 2026.</p>
+          <p class="links">
+            <a href="https://spice-route-next.vercel.app" target="_blank" rel="noopener">Open the demo</a>
+            <a href="https://github.com/talk2zamil-alt/spice-route-next" target="_blank" rel="noopener">See how it is built</a>
+          </p>
+        </div>
+      </div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: talk2zamil@gmail.com</p>
+    <section class="wrap" id="steps" aria-labelledby="steps-title">
+      <h2 id="steps-title">How we would work together</h2>
+      <ol class="steps">
+        <li><strong>We talk.</strong> You tell me how you take bookings today and what goes wrong.</li>
+        <li><strong>I show you a plan.</strong> You see what I will build and what it costs before you decide.</li>
+        <li><strong>I build and test it.</strong> You try it on your own phone before your guests do.</li>
+        <li><strong>You go live.</strong> I show you how everything works.</li>
+      </ol>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Tell me about your restaurant</h2>
+        <p>I am Zamil, a new web developer and automation builder. I am looking for my first restaurant clients, so you will work directly with me.</p>
+        <a class="button" href="mailto:talk2zamil@gmail.com?subject=A%20website%20for%20my%20restaurant">talk2zamil@gmail.com</a>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>Built during my 12-week journey.</p>
+  <footer class="wrap">
+    <p>Built by Zamil. <a href="https://github.com/talk2zamil-alt">GitHub</a></p>
   </footer>
 </body>
 </html>
